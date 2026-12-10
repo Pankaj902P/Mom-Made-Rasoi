@@ -1,0 +1,8 @@
+Put the brand film here, named exactly:
+
+    mom-made-film.mp4
+
+It plays muted and looping in the "Made by hand, the slow way" section, and only while that section is on screen.
+Until the file exists, the section shows the jar photo (assets/img/film-poster.jpg) with a slow zoom.
+
+Tips: landscape 16:9, 1920x1080 or 1280x720, 10-30 seconds, under about 8 MB (H.264 MP4).
